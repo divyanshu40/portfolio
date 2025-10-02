@@ -96,7 +96,7 @@ const Portfolio = () => {
                 <i className="bi bi-github"></i>
                 </a>
                 <a
-                href="https://www.linkedin.com/in/divyanshu-no-last-name-8b3014214/"
+                href="https://www.linkedin.com/in/divyanshu-8b3014214/"
                 target="blank"
                   className="fs-2 fw-medium"
                   style={{cursor: "pointer" }}
